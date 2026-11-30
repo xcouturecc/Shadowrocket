@@ -1,12 +1,13 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/stream.conf
-# Source Last Updated: 2026-08-05T12:33:03.807Z
-# Source Content Hash: zUz1VG1GEGDNA7O_peH1kT11FMk5EfMyBg-nwRQGpoE$
+# Source Last Updated: 2026-11-30T09:44:05.577Z
+# Source Content Hash: lM7KlfVZFV1vvG55vt6WoLvq5NscabKNatDSEpQF7V8$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: PROCESS-NAME=14
-# Rule Count: 321
+# Rule Count: 322
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,kfs.io
 DOMAIN-SUFFIX,my5.tv

@@ -1,12 +1,13 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/direct.conf
-# Source Last Updated: 2026-08-29T18:37:13.404Z
-# Source Content Hash: cHGPw28cUlHeJPPagi8Xu_fFZ8zOSPij9yiiZy5La3M$
+# Source Last Updated: 2026-11-30T09:44:05.969Z
+# Source Content Hash: k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: PROCESS-NAME=36
-# Rule Count: 183
+# Rule Count: 184
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,m2m
 DOMAIN-SUFFIX,home

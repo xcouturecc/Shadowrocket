@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/ai_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN-SUFFIX,g.ai"
   - "DOMAIN-SUFFIX,x.ai"
   - "DOMAIN-SUFFIX,ai.com"
@@ -20,6 +21,7 @@ payload:
   - "DOMAIN-SUFFIX,chatgpt.com"
   - "DOMAIN,claude.site"
   - "DOMAIN-SUFFIX,clipdrop.co"
+  - "DOMAIN-SUFFIX,opencode.ai"
   - "DOMAIN-SUFFIX,chatgpt.site"
   - "DOMAIN-SUFFIX,deepmind.com"
   - "DOMAIN,ai.google.dev"

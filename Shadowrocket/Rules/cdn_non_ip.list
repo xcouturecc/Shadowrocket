@@ -1,12 +1,13 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/cdn.conf
-# Source Last Updated: 2026-10-23T06:28:09.042Z
-# Source Content Hash: 2-A-ua7q9c1-wq44SGiChuwVtDSUsjXRsN7wZJVQiU4$
+# Source Last Updated: 2026-11-30T09:44:05.913Z
+# Source Content Hash: 7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 85
+# Rule Count: 86
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,cdn-msp.jmcomic.me
 DOMAIN,cdn-msp.18comic.org
 DOMAIN,cdn-msp.18comic.vip

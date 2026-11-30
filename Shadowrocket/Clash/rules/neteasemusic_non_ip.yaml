@@ -1,5 +1,6 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/neteasemusic_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN-SUFFIX,music.126.net"
   - "DOMAIN-SUFFIX,music.163.com"

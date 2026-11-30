@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/global_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN-SUFFIX,ac"
   - "DOMAIN-SUFFIX,ai"
   - "DOMAIN-SUFFIX,at"
@@ -1162,6 +1163,7 @@ payload:
   - "DOMAIN-SUFFIX,orionbrowser.com"
   - "DOMAIN-SUFFIX,ovpnleaktest.com"
   - "DOMAIN-SUFFIX,privacytest.info"
+  - "DOMAIN-SUFFIX,propertyguru.com"
   - "DOMAIN-SUFFIX,redditstatic.com"
   - "DOMAIN-SUFFIX,reutersmedia.net"
   - "DOMAIN-SUFFIX,shutterstock.com"

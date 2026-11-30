@@ -1,12 +1,13 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
-# Source Last Updated: 2026-08-05T12:33:04.400Z
-# Source Content Hash: X8kc8kYRsrmysFRnzFpY5Aw2PsmE-xu8_9PdEFl0RFk$
+# Source Last Updated: 2026-11-30T09:44:05.910Z
+# Source Content Hash: 4veh_rIT9jSYhGLMa4TO05QRJ-pSlsqqH0CyaYi1Cyc$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 9
+# Rule Count: 10
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,cn.apple.com
 DOMAIN-SUFFIX,icloud.com.cn

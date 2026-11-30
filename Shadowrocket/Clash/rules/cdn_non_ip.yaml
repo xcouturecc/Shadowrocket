@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/cdn_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN,cdn-msp.jmcomic.me"
   - "DOMAIN,cdn-msp.18comic.org"
   - "DOMAIN,cdn-msp.18comic.vip"

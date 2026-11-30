@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/direct_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN-SUFFIX,lan"
   - "DOMAIN-SUFFIX,m2m"
   - "DOMAIN-SUFFIX,home"

@@ -1,10 +1,10 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/apple_services.conf
-# Source Last Updated: 2026-08-05T12:33:04.405Z
-# Source Content Hash: D1NZxJ0P8otGR-pmWun3-MR6MHrTyyNdXdnytT_bmcg$
+# Source Last Updated: 2026-11-30T09:44:05.911Z
+# Source Content Hash: aaJMws16DyfHUCy6u42u0vR_BVZ0Kkh64eYNXSwXiBI$
 # License: AGPL-3.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: DOMAIN-SUFFIX=16, PROCESS-NAME=8
+# Unsupported or inapplicable entries removed: DOMAIN=1, DOMAIN-SUFFIX=16, PROCESS-NAME=8
 # Rule Count: 1
 IP-CIDR,17.0.0.0/8,no-resolve

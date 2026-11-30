@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/download_domainset.list
 payload:
+  - "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - ".gcr.io"
   - "ghp.ci"
   - ".k8s.io"

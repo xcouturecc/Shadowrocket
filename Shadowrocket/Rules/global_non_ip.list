@@ -1,12 +1,13 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/global.conf
-# Source Last Updated: 2026-10-30T12:53:49.104Z
-# Source Content Hash: YHGpTn9t9tvWQMj8keK8ibhbMiBE1QsH5esYt-Sx3Ik$
+# Source Last Updated: 2026-11-30T13:39:50.116Z
+# Source Content Hash: RyZBdJyrQVVbwNG94WyducurJ6P3Q2k2DBXayFTuNbc$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 1276
+# Rule Count: 1278
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,ac
 DOMAIN-SUFFIX,ai
 DOMAIN-SUFFIX,at
@@ -1168,6 +1169,7 @@ DOMAIN-SUFFIX,myanimeshelf.com
 DOMAIN-SUFFIX,orionbrowser.com
 DOMAIN-SUFFIX,ovpnleaktest.com
 DOMAIN-SUFFIX,privacytest.info
+DOMAIN-SUFFIX,propertyguru.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,reutersmedia.net
 DOMAIN-SUFFIX,shutterstock.com

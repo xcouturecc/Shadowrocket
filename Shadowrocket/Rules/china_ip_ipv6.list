@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
-# Source Last Updated: 2026-11-28T14:14:30.319Z
-# Source Content Hash: DB8RlHr1tqFFwj3JB5_djqekGEfdGeZywSBBgbZ6yXM$
+# Source Last Updated: 2026-11-30T09:44:06.113Z
+# Source Content Hash: soS7OZW5gcVnMjxzoAod_orNp6uyEUshcpDc1fnipVI$
 # License: CC-BY-SA-2.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: none
-# Rule Count: 3451
+# Unsupported or inapplicable entries removed: DOMAIN=1
+# Rule Count: 3444
 IP-CIDR6,2001:250::/30
 IP-CIDR6,2001:254::/33
 IP-CIDR6,2001:255::/32
@@ -2009,7 +2009,6 @@ IP-CIDR6,2406:840:550::/44
 IP-CIDR6,2406:840:560::/43
 IP-CIDR6,2406:840:580::/41
 IP-CIDR6,2406:840:600::/41
-IP-CIDR6,2406:840:681::/48
 IP-CIDR6,2406:840:682::/47
 IP-CIDR6,2406:840:684::/46
 IP-CIDR6,2406:840:688::/45
@@ -2485,13 +2484,7 @@ IP-CIDR6,2406:840:f500::/40
 IP-CIDR6,2406:840:f600::/42
 IP-CIDR6,2406:840:f640::/43
 IP-CIDR6,2406:840:f670::/44
-IP-CIDR6,2406:840:f680::/47
-IP-CIDR6,2406:840:f682::/48
-IP-CIDR6,2406:840:f684::/46
-IP-CIDR6,2406:840:f688::/45
-IP-CIDR6,2406:840:f690::/44
-IP-CIDR6,2406:840:f6a0::/43
-IP-CIDR6,2406:840:f6c0::/42
+IP-CIDR6,2406:840:f680::/41
 IP-CIDR6,2406:840:f700::/40
 IP-CIDR6,2406:840:f800::/42
 IP-CIDR6,2406:840:f840::/43

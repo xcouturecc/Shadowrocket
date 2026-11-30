@@ -1,6 +1,7 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Source: Shadowrocket/Rules/apple_intelligence_non_ip.list
 payload:
+  - "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe"
   - "DOMAIN,cp4.cloudflare.com"
   - "DOMAIN,apple-relay.apple.com"
   - "DOMAIN,gspe1-ssl.ls.apple.com"
