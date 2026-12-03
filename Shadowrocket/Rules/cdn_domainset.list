@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/cdn.conf
-# Source Last Updated: 2026-12-01T14:04:21.546Z
-# Source Content Hash: Ku91PyJkYZInoOOdFqSZ8D7GhaGtNG839AbvmDWqJgM$
+# Source Last Updated: 2026-12-02T05:29:19.412Z
+# Source Content Hash: lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 4698
+# Rule Count: 4699
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 0x0.st
 eep.io
@@ -1890,6 +1890,7 @@ f.convertkit.com
 .fakestoreapi.com
 fast.appcues.com
 fdn.gsmarena.com
+file-paa.zoom.us
 .files.bbci.co.uk
 .files.gitbook.io
 files.stripe.com
