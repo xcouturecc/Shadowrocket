@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-04T23:53:08.399Z
-# Source Content Hash: Wxz0572nIHv-uuTjJfJ2_KOIRMuXwlBkfg0QJ5SAhpY$
+# Source Last Updated: 2026-12-05T23:13:50.396Z
+# Source Content Hash: e31xVy0au2uf2Oi5WmjkzwFHusjAr7gFicjanV5mq8U$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3528
+# Rule Count: 3531
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
@@ -850,6 +850,7 @@ yk-netspeed.nwtel.ca
 40gspeedtest.mnsi.net
 armageddon.uvensys.de
 aus-nperf.verizon.net
+cellular-st.pttnz.com
 d-pcommunications.com
 dallas1.cabospeed.com
 duncan1.cabospeed.com
@@ -1383,6 +1384,7 @@ dalspeedtest.rtatel.com
 denizli.verinomidns.com
 dgtookla01.fibering.com
 fast.blackbearfiber.com
+gigagpon.giganet.com.tr
 h1speedtest.htelecom.es
 hasanspts.hascoding.com
 hizaydin.durunet.com.tr
@@ -2344,6 +2346,7 @@ msk.speedtest.reynard.cloud
 mspeedtest.linkceara.com.br
 nets-mad01.servihosting.net
 ny00svp-speed11.svc.tds.net
+nyc.speedtest.flavius.cloud
 ookla.mci-1.serverforge.org
 ooklaspeedtest.as198053.net
 ord-cos1-ookla-1.99.network

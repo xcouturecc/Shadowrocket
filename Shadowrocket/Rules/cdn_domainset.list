@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/cdn.conf
-# Source Last Updated: 2026-12-05T06:56:41.931Z
-# Source Content Hash: Pu7k7A-RDdEpm37YQwJDuAiXoPx2yryNs0sc09RGjVc$
+# Source Last Updated: 2026-12-05T16:16:06.338Z
+# Source Content Hash: qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 4701
+# Rule Count: 4704
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 0x0.st
 eep.io
@@ -1047,6 +1047,7 @@ s3.anilist.co
 s3.envato.com
 s3.go2778.com
 s4.anilist.co
+s53.erome.com
 sat.windy.com
 .sendspace.com
 .sfbassets.com
@@ -1790,6 +1791,7 @@ assets.volvo.com
 assets.xmind.net
 assets.zephr.com
 assets2.canny.io
+avatar.erome.com
 badges.gitter.im
 .blackbaudcdn.net
 .blink-script.com
@@ -3573,6 +3575,7 @@ quests.armorgames.com
 resize-image.vocus.cc
 resizing.flixster.com
 resource-accel.fs.com
+resource.flomoapp.com
 resource.logitech.com
 rest.happierleads.com
 scontent.whatsapp.net
