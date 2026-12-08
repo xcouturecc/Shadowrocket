@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-05T23:13:50.396Z
-# Source Content Hash: e31xVy0au2uf2Oi5WmjkzwFHusjAr7gFicjanV5mq8U$
+# Source Last Updated: 2026-12-08T05:40:33.824Z
+# Source Content Hash: OH07R5WhXGzk_ABY-D90Y9UpIGq0sb0oNOE7jVI20qc$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3531
+# Rule Count: 3534
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
@@ -198,6 +198,7 @@ iad-rtr1.guwin.us
 iperf.gakijken.nl
 kami.smartone.com
 lon-rtr1.guwin.us
+mci-rtr1.guwin.us
 mirror.nforce.com
 mns.i-systems.com
 nico2004canada.de
@@ -1892,6 +1893,7 @@ ookla-ks.mercuryfiber.com
 .ookla-speedtests.e2ro.com
 ookla.la.ca.sharktech.net
 ookla.oriontelecom.com.br
+ookla.services.proxad.net
 ookla1.1und1-mobilfunk.de
 ookla2.1und1-mobilfunk.de
 ookla3.1und1-mobilfunk.de
@@ -2473,6 +2475,7 @@ speedtesthost.sasknet.sk.ca
 speedtestla.gethotwired.com
 speedtestlon.telefonica.com
 srv12.mtlcx03.fibrenoire.ca
+st02.speedtest.techminds.ca
 stbarriewireless.rogers.com
 stbowmanville.netcrawler.ca
 stguelphwireless.rogers.com

@@ -1,11 +1,11 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/telegram.conf
-# Source Last Updated: 2026-08-13T14:34:35.340Z
-# Source Content Hash: m4nwfeQVBUEMqFes8QCpK8lYP_bF0GXmWzqjOTXMHZs$
+# Source Last Updated: 2026-12-08T09:22:59.957Z
+# Source Content Hash: vuh9TG3PerYchpbmy4HkZvqgVVr2IGBudSPAKiFFqY4$
 # License: AGPL-3.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: none
+# Unsupported or inapplicable entries removed: DOMAIN=1
 # Rule Count: 14
 IP-CIDR,91.105.192.0/23,no-resolve
 IP-CIDR,91.108.4.0/22,no-resolve
