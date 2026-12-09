@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-08T05:40:33.824Z
-# Source Content Hash: OH07R5WhXGzk_ABY-D90Y9UpIGq0sb0oNOE7jVI20qc$
+# Source Last Updated: 2026-12-09T02:33:34.368Z
+# Source Content Hash: wfd8jc4Q0MpC3_lEERObvEFrg8em211B5HdLZyKIZXI$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3534
+# Rule Count: 3552
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
@@ -472,6 +472,7 @@ sp1.sellnett.com.br
 sp1.snsinternet.com
 sp1.suprinet.net.br
 sp2.clouddesktop.in
+speed.ambalanet.com
 speed.datahouse.net
 speed.fs-it.systems
 speed.malang.net.in
@@ -2476,6 +2477,22 @@ speedtestla.gethotwired.com
 speedtestlon.telefonica.com
 srv12.mtlcx03.fibrenoire.ca
 st02.speedtest.techminds.ca
+st03.speedtest.techminds.ca
+st05.speedtest.techminds.ca
+st07.speedtest.techminds.ca
+st09.speedtest.techminds.ca
+st12.speedtest.techminds.ca
+st13.speedtest.techminds.ca
+st14.speedtest.techminds.ca
+st15.speedtest.techminds.ca
+st17.speedtest.techminds.ca
+st22.speedtest.techminds.ca
+st24.speedtest.techminds.ca
+st32.speedtest.techminds.ca
+st33.speedtest.techminds.ca
+st35.speedtest.techminds.ca
+st36.speedtest.techminds.ca
+st37.speedtest.techminds.ca
 stbarriewireless.rogers.com
 stbowmanville.netcrawler.ca
 stguelphwireless.rogers.com
@@ -2944,6 +2961,7 @@ speedtest.accessoninternet.com
 speedtest.ade01.launtel.net.au
 speedtest.amazonasfiber.com.br
 speedtest.amazontelecom.com.br
+speedtest.ash.rolltide.network
 speedtest.atl1.jmfnetworks.net
 speedtest.belmontcountygig.com
 speedtest.bigventuresmedia.com
