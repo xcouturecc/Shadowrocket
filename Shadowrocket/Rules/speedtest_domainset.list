@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-15T13:17:03.341Z
-# Source Content Hash: WXEjW_9cAo3wfyvMkkuxdqAgpZ4DcSmxQI0nEy_w8ug$
+# Source Last Updated: 2026-12-16T08:01:13.334Z
+# Source Content Hash: ZJ5L6qEGbdOyHUTUMLXneCQHK4HHhHqnW85jxGcOqBk$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3568
+# Rule Count: 3569
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
@@ -1268,6 +1268,7 @@ speedtest.micron21.com
 .speedtest.mire.sfr.net
 speedtest.mismenet.net
 speedtest.mixam.com.br
+speedtest.moklav.co.jp
 speedtest.net360.cloud
 speedtest.netflash.net
 speedtest.netzwerge.de
