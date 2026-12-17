@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
-# Source Last Updated: 2026-12-16T01:14:59.114Z
-# Source Content Hash: sBA1d2LfDPW539SteQ76UWk1IV_vJZ79xLuwaU_GCFo$
+# Source Last Updated: 2026-12-16T16:00:02.060Z
+# Source Content Hash: iFiHl3PB0hTvO1JQdF0VnmDWjjpB3DM4ersxnGE-I_U$
 # License: CC-BY-SA-2.0
 # Conversion Mode: ip
 # Unsupported or inapplicable entries removed: DOMAIN=1
-# Rule Count: 1291
+# Rule Count: 1293
 IP-CIDR6,2001:250::/30
 IP-CIDR6,2001:254::/33
 IP-CIDR6,2001:255::/32
@@ -67,6 +67,7 @@ IP-CIDR6,2400:7fc0:a000::/36
 IP-CIDR6,2400:7fc0:bb00::/40
 IP-CIDR6,2400:7fc0:c000::/36
 IP-CIDR6,2400:8200::/32
+IP-CIDR6,2400:89c0:1013::/48
 IP-CIDR6,2400:89c0:1050::/46
 IP-CIDR6,2400:89c0:1130::/44
 IP-CIDR6,2400:89c0:1150::/48
@@ -113,6 +114,7 @@ IP-CIDR6,2400:a860:1::/48
 IP-CIDR6,2400:a860:2::/47
 IP-CIDR6,2400:a860:4::/46
 IP-CIDR6,2400:a860:8::/47
+IP-CIDR6,2400:a860:a::/48
 IP-CIDR6,2400:a980::/29
 IP-CIDR6,2400:ae00:1981::/48
 IP-CIDR6,2400:b200::/32
