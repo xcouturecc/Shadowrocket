@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-16T08:01:13.334Z
-# Source Content Hash: ZJ5L6qEGbdOyHUTUMLXneCQHK4HHhHqnW85jxGcOqBk$
+# Source Last Updated: 2026-12-17T21:11:02.579Z
+# Source Content Hash: vwkJO5XFTEji1eS-fcjm6sLgW2ZBvIOa-u0yW_kSiKY$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3569
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 3571
 .fast.com
 fastme.ir
 .nperf.net
@@ -647,6 +646,7 @@ ookla.nw8.as6453.net
 ookla.opticaltel.com
 ookla.pvu.as6453.net
 ookla.pye.as6453.net
+ookla.scaleblade.com
 ookla.slimnet.com.br
 ookla.snt.utwente.nl
 ookla.svw.as6453.net
@@ -2002,6 +2002,7 @@ speedtest.rajeshcable.com
 speedtest.respawnhost.com
 speedtest.rtm.t-mobile.nl
 speedtest.samparkinfo.com
+speedtest.securing365.com
 speedtest.sesfiber.com.br
 speedtest.sg.aixxycode.id
 speedtest.sinetonline.net
@@ -2367,6 +2368,7 @@ sp1.boomerangtelecom.com.br
 spdtest.omegatelecom.net.br
 speed.kansas.smishcraft.com
 speed.lax-1.serverforge.org
+speednetbc.brsserver.com.br
 speedtest-asiago.wifiweb.it
 speedtest-bne0.encoo.com.au
 speedtest-ist1.netlojik.com

@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
-# Source Last Updated: 2026-11-30T09:44:05.923Z
-# Source Content Hash: 9AAzmCywAmgKGiSqhf7zOiV0i1iqOGTPVMRjG_tGdIQ$
+# Source Last Updated: 2026-12-17T15:29:00.440Z
+# Source Content Hash: ec2KF_hOfVr94jfC4L4WfsI6uO2Pgo4ePwkJ2aUnSQk$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 5
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 4
 DOMAIN-SUFFIX,music.126.net
 DOMAIN-SUFFIX,music.163.com
 USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90

@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/ai.conf
-# Source Last Updated: 2026-11-30T09:44:05.908Z
-# Source Content Hash: mlASt2M64Fm0FnXsUziktXyyP2S5pp270dEw5kfQ7gM$
+# Source Last Updated: 2026-12-17T15:29:00.414Z
+# Source Content Hash: VUQ_NvHeJnFmRpa_Hb34kv5LP8GAPjVtuUemGcnv-sM$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: URL-REGEX=1
-# Rule Count: 60
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 59
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,ai.com
@@ -65,5 +64,5 @@ DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
-DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
+DOMAIN-KEYWORD,openai

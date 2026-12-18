@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/apple_intelligence.conf
-# Source Last Updated: 2026-11-30T09:44:05.910Z
-# Source Content Hash: ZWtO5VCCTSNOslFb0gEHPRpEJ2dXtrpHIfcSr9rirew$
+# Source Last Updated: 2026-12-17T15:29:00.419Z
+# Source Content Hash: xpmxyv2mV5TggxTYsSRMFAx5xOAeXrCSJHDDaepMcV4$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 6
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 5
 DOMAIN,cp4.cloudflare.com
 DOMAIN,apple-relay.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com

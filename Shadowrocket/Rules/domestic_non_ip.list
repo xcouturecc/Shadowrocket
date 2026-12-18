@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/domestic.conf
-# Source Last Updated: 2026-12-03T09:04:02.344Z
-# Source Content Hash: feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw$
+# Source Last Updated: 2026-12-17T15:29:00.514Z
+# Source Content Hash: 4u3urknLCigc483jQ8VYZVIqTdPvqRmA2-VTWwZ6XK8$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 879
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 878
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn

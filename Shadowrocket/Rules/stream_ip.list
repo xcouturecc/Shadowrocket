@@ -1,11 +1,11 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/stream.conf
-# Source Last Updated: 2026-12-14T09:38:09.359Z
-# Source Content Hash: P0A0fOAJTg-Ui8Sn0AXqsSDCuUSKqBag7tbEdKTia_w$
+# Source Last Updated: 2026-12-17T15:29:00.179Z
+# Source Content Hash: GG5mOTV7DUIedXoewqgBNKcVQEHG8umMWZtIEURu-3g$
 # License: AGPL-3.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: DOMAIN=1
+# Unsupported or inapplicable entries removed: none
 # Rule Count: 19
 IP-CIDR,23.246.18.0/23,no-resolve
 IP-CIDR,35.186.224.47/32,no-resolve

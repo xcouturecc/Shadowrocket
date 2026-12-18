@@ -1,11 +1,11 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/domestic.conf
-# Source Last Updated: 2026-11-30T09:44:05.905Z
-# Source Content Hash: bc7gKQc84D8WEt28MZZXYQ9yvlnKIUJ3JnXpt1iuayE$
+# Source Last Updated: 2026-12-17T15:29:00.468Z
+# Source Content Hash: ffXLbo4I2B8DQKqKBL2URyiMp7J3KDFdWNVaC8ZcCH4$
 # License: AGPL-3.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: DOMAIN=1
+# Unsupported or inapplicable entries removed: none
 # Rule Count: 2
 IP-CIDR,140.205.1.0/24,no-resolve
 IP-CIDR,162.14.0.0/18,no-resolve

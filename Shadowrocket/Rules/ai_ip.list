@@ -1,11 +1,11 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/ai.conf
-# Source Last Updated: 2026-12-11T21:59:44.557Z
-# Source Content Hash: RPlUKWVSHrnzU-F2nyhFAlmrHGr9XCwpodbCabe0JEs$
+# Source Last Updated: 2026-12-17T15:29:00.713Z
+# Source Content Hash: FMzjwierd2ZBeyjms4bDBYgXOxjytJJidAYdIhvpmS8$
 # License: AGPL-3.0
 # Conversion Mode: ip
-# Unsupported or inapplicable entries removed: DOMAIN=1
+# Unsupported or inapplicable entries removed: none
 # Rule Count: 854
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve

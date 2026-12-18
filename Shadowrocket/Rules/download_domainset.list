@@ -1,13 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/download.conf
-# Source Last Updated: 2026-12-08T07:34:27.372Z
-# Source Content Hash: gC8BcWdvLb2wL2-jpatxgZ97ALxsIAmedM_-YIRRBpY$
+# Source Last Updated: 2026-12-17T15:29:00.698Z
+# Source Content Hash: Vli5jWic-dCzvaaRBhBzYaG_3U2hNDm6qrAzI0o4clg$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 1972
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Rule Count: 1971
 .gcr.io
 ghp.ci
 .k8s.io
