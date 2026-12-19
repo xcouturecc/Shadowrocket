@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-17T21:11:02.579Z
-# Source Content Hash: vwkJO5XFTEji1eS-fcjm6sLgW2ZBvIOa-u0yW_kSiKY$
+# Source Last Updated: 2026-12-18T21:07:45.641Z
+# Source Content Hash: VMg2YcGBgwUIsVOR4o7d3sQUENGYfy7BgxczZv1rnR4$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3571
+# Rule Count: 3574
 .fast.com
 fastme.ir
 .nperf.net
@@ -780,6 +780,7 @@ speedtest.vee.com.tw
 speedtest.vpsfree.es
 .speedtest.warian.net
 speedtest.westpa.net
+speedtest.wifiman.at
 speedtest.wsp.net.br
 speedtest.xipnet.com
 speedtest.yalniz.net
@@ -1781,6 +1782,7 @@ speedtest.meerfarbig.net
 speedtest.mia.upx.net.br
 speedtest.mtl.cooptel.ca
 speedtest.mum.excitel.in
+speedtest.nerdpol.online
 speedtest.netcalibre.net
 speedtest.netwifi.com.tr
 speedtest.nuclearhost.it
@@ -2602,6 +2604,7 @@ speedtest-nl.hyperfilter.com
 speedtest-sossano.wifiweb.it
 speedtest-syd.thecore.net.au
 speedtest-tr.atakanozban.com
+speedtest-tucson.ideatek.com
 speedtest-wichita.kanren.net
 speedtest-zion.fireflyva.com
 speedtest.airnetnetworks.com
