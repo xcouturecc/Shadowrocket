@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/non_ip/domestic.conf
-# Source Last Updated: 2026-12-17T15:29:00.514Z
-# Source Content Hash: 4u3urknLCigc483jQ8VYZVIqTdPvqRmA2-VTWwZ6XK8$
+# Source Last Updated: 2026-12-23T08:22:26.171Z
+# Source Content Hash: 29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM$
 # License: AGPL-3.0
 # Conversion Mode: domain
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 878
+# Rule Count: 881
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -331,6 +331,8 @@ DOMAIN-SUFFIX,115img.com
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,360doc.com
+DOMAIN-SUFFIX,71edge.com
+DOMAIN-SUFFIX,71edge.net
 DOMAIN-SUFFIX,addlink.cn
 DOMAIN-SUFFIX,ali213.net
 DOMAIN-SUFFIX,aliapp.org
@@ -748,6 +750,7 @@ DOMAIN-SUFFIX,volcvideo.com
 DOMAIN-SUFFIX,wandoujia.com
 DOMAIN-SUFFIX,weathercn.com
 DOMAIN-SUFFIX,wmsjsteam.com
+DOMAIN-SUFFIX,wxlivecdn.com
 DOMAIN-SUFFIX,xinhuanet.com
 DOMAIN-SUFFIX,yangkeduo.com
 DOMAIN-SUFFIX,youzanyun.com
