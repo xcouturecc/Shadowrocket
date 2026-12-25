@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/cdn.conf
-# Source Last Updated: 2026-12-17T15:29:00.687Z
-# Source Content Hash: 8hWworXUeN3u-Ba3Rl1jjkG5FSD6ULtqKpbQvPOx9DA$
+# Source Last Updated: 2026-12-24T12:55:00.849Z
+# Source Content Hash: jVhKo7Rt7_3Wa9oHVWbu9BQS4ipivksy0aFsjtCjqaA$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 4703
+# Rule Count: 4704
 0x0.st
 eep.io
 .esm.sh
@@ -1136,6 +1136,7 @@ cdn.arduino.cc
 cdn.builder.io
 cdn.candid.org
 cdn.channel.io
+cdn.cnstrc.com
 cdn.concert.io
 .cdn.cwinfo.net
 cdn.cxense.com
