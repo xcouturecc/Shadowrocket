@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-26T20:50:17.109Z
-# Source Content Hash: ouu9d5uE-isIW5kqJP5NB92cOkpy0lMB16Tr0KvHLTQ$
+# Source Last Updated: 2026-12-29T01:04:12.104Z
+# Source Content Hash: PtmvzPy6-BzHhi5BHKKgGR4oVoQX-Sp4LhUvpabp4pc$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3620
+# Rule Count: 3621
 .fast.com
 fastme.ir
 .nperf.net
@@ -154,6 +154,7 @@ sp.tulipgroup.io
 sp1.atcc-gns.net
 sp1.ecolink.coop
 sp1.vlink.net.br
+sp1.vmofiber.com
 sp3.atcc-gns.net
 sp7.atcc-gns.net
 speed.fiber23.it
