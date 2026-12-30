@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/china_ip_ipv6.conf
-# Source Last Updated: 2026-12-28T14:22:55.945Z
-# Source Content Hash: ukM1enQ3tmvBqTm2NPG8qS_S9NNEvKnPb40DNmkro98$
+# Source Last Updated: 2026-12-29T13:35:06.795Z
+# Source Content Hash: PT7CHm76UT-dsfhYj62AU-AG6Uq1ou19b9c30zG27Ho$
 # License: CC-BY-SA-2.0
 # Conversion Mode: ip
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 1289
+# Rule Count: 1290
 IP-CIDR6,2001:250::/30
 IP-CIDR6,2001:254::/33
 IP-CIDR6,2001:255::/32
@@ -1026,6 +1026,7 @@ IP-CIDR6,2408:8a00:c000::/36
 IP-CIDR6,2408:8a00:d000::/37
 IP-CIDR6,2408:8a00:e000::/35
 IP-CIDR6,2408:8a01::/36
+IP-CIDR6,2408:8a01:a0ff::/48
 IP-CIDR6,2408:8a02:b110::/44
 IP-CIDR6,2408:8a02:b120::/44
 IP-CIDR6,2408:8a03:ef00::/40
