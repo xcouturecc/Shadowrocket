@@ -1,8 +1,8 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/download.conf
-# Source Last Updated: 2026-12-26T15:44:36.885Z
-# Source Content Hash: jdt03Ak6z7UcIF5xn8ixh2qUkTZKO9SmdrDDQUSaSac$
+# Source Last Updated: 2026-12-30T15:24:19.795Z
+# Source Content Hash: SQqGqw98pN_ExL_rqxmQyEuV2iOFQ4ebDREMA-dioXA$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
@@ -263,7 +263,7 @@ file.chobit.cc
 .files.1drv.com
 free.hands.com
 .freemirror.org
-ftp.acc.umu.se
+.ftp.acc.umu.se
 ftp.agh.edu.pl
 .ftp.debian.org
 ftp.eutelia.it
