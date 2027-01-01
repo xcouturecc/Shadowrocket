@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/ip/china_ip.conf
-# Source Last Updated: 2026-12-29T22:41:55.149Z
-# Source Content Hash: 2D7AQEXSJb7NLgKJjWzUTe500yd6qO-Qh1y3ybT43rU$
+# Source Last Updated: 2026-12-31T22:39:07.164Z
+# Source Content Hash: FmQY8bKHOumcGfw23b8FC8cJxETzXdujL8MEam2Vrso$
 # License: CC-BY-SA-2.0
 # Conversion Mode: ip
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3860
+# Rule Count: 3859
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -1492,7 +1492,7 @@ IP-CIDR,110.173.192.0/19
 IP-CIDR,110.176.0.0/12
 IP-CIDR,110.199.0.0/16
 IP-CIDR,110.203.0.0/23
-IP-CIDR,110.211.0.0/23
+IP-CIDR,110.211.0.0/22
 IP-CIDR,110.218.0.0/15
 IP-CIDR,110.228.0.0/14
 IP-CIDR,110.236.0.0/15
@@ -2508,7 +2508,6 @@ IP-CIDR,132.237.134.0/24
 IP-CIDR,133.226.32.0/20
 IP-CIDR,134.175.0.0/16
 IP-CIDR,138.113.30.0/24
-IP-CIDR,138.113.40.0/24
 IP-CIDR,138.113.59.0/24
 IP-CIDR,138.113.94.0/24
 IP-CIDR,138.113.96.0/22

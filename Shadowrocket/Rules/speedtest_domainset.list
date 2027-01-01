@@ -1,12 +1,12 @@
 # AUTO-GENERATED FILE. DO NOT EDIT.
 # Converted for Shadowrocket from Sukka Ruleset.
 # Source: https://ruleset.skk.moe/List/domainset/speedtest.conf
-# Source Last Updated: 2026-12-30T22:45:51.604Z
-# Source Content Hash: wYPy3N0HF33FaXiJEebYCIVx3mPtO3WVhcnspEP9Jag$
+# Source Last Updated: 2026-12-31T22:39:07.103Z
+# Source Content Hash: NtZxNDnMyeI_ojqWHk5aX_uP7CuOXHmIdr6YRbguwhE$
 # License: AGPL-3.0
 # Conversion Mode: domainset
 # Unsupported or inapplicable entries removed: none
-# Rule Count: 3624
+# Rule Count: 3627
 .fast.com
 fastme.ir
 .nperf.net
@@ -464,6 +464,7 @@ ookla-mi01.nexim.it
 ookla-mil.seeweb.it
 ookla.dl.as4755.net
 .ookla.ham1.x-ion.de
+ookla.kalafunga.net
 ookla.mu.as6453.net
 ookla.surnet.com.tr
 ookla01.citynet.net
@@ -2746,6 +2747,7 @@ speedtestlscr.vexusfiber.com
 speedtestmadrid2.vodafone.es
 speedtestmia.gethotwired.com
 speedtestmm01.interplanet.it
+speedtestserver.nntitalia.it
 speedtestsirsa.tripleplay.in
 speedtestvr01.interplanet.it
 spetstfla04.timbrasil.com.br
@@ -3029,6 +3031,7 @@ speedtest.bigventuresmedia.com
 .speedtest.bluespanwireless.com
 speedtest.bri01.launtel.net.au
 speedtest.ceanettelecom.com.br
+speedtest.clickinformatica.net
 speedtest.colera.jctecnics.net
 speedtest.csg1.jmfnetworks.net
 speedtest.fiberlinknetwork.net
