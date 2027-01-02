@@ -2,3 +2,7 @@
 # Source: Shadowrocket/Rules/apple_services_ip.list
 payload:
   - "17.0.0.0/8"
+  - "2403:300:a42::/48"
+  - "2403:300:a51::/48"
+  - "2620:149:a44::/48"
+  - "2a01:b740:a42::/48"
